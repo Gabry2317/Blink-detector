@@ -13,19 +13,16 @@ It uses MediaPipe Face Mesh to track your eyes and computes the **Eye Aspect Rat
 ## Installation
 
 ```bash
-git clone <repo-url>
+#after the clone
+
 cd blink-detector
-
-python -m venv venv
-venv\Scripts\activate
-
 pip install opencv-python numpy mediapipe pydirectinput
 ```
 
 ## Usage
 
 ```bash
-python main.py
+py Riconoschimento.py
 ```
 
 Look at the camera and blink. The program presses the key set in `config.json` while your eyes are closed.
