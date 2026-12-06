@@ -1,5 +1,6 @@
 {
-    "SOGLIA": 0.10,
+    "SOGLIA": 0.20,
     "ERROR_FIX": 0.8,
+    "NOICE" : 80,
     "KEY":"space"
 }
